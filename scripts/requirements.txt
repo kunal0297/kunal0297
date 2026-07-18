@@ -1,0 +1,9 @@
+# Derived from the actual imports used by scripts/*.py
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.0
+numpy>=2.0
+Pillow>=10.4
+opencv-python-headless>=4.10
+rembg>=2.0.59
+onnxruntime>=1.18
