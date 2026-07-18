@@ -31,9 +31,9 @@
 <p><b>AI/ML Developer · Open Source Contributor · GATE CS 2027 Aspirant</b></p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-KUNAL0297-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KUNAL0297)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kunal_Pandey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-YOUR_SITE-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kunal_Pandey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kunalpandey06/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-YOUR_SITE-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://kunalpandey.framer.website/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunalpandey0297@gmail.com)
 
 <br>
 
